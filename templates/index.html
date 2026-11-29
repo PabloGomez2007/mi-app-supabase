@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi App con Python y Supabase</title>
+</head>
+<body>
+    <h1>Guardar dato en Supabase</h1>
+    <form method="POST">
+        <input type="text" name="texto" placeholder="Escribe algo..." required>
+        <button type="submit">Guardar</button>
+    </form>
+    <h2>Datos guardados:</h2>
+    <ul>
+        {% for item in datos %}
+            <li>{{ item.texto }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
